@@ -1,6 +1,4 @@
-# **Requirements.**
-
-##**Requirements voor studenten.**
+**Requirements voor studenten.**
 
 Formulieren bekijken die op de student van toepassing zijn.
 Formulier invullen voor zichzelf.
@@ -17,7 +15,7 @@ Een pagina voor de nog in te vullen formulieren die open staan voor de student.
 
 
 
-##**Requirements voor docenten**
+**Requirements voor docenten**
 
 Formulieren aanmaken.
 Formulieren openzetten voor bepaalde studenten.
@@ -33,12 +31,12 @@ Formulier zelf kunnen invullen voor studenten.
 Eigen antwoorden in een formulier kunnen aanpassen.
 Een algoritme zodat een cijfer uiteindelijk uit het ingevulde formulier rolt.
 
-## **Requirements voor WED**
+**Requirements voor WED**
 
 Zien of leerlingen de formulieren hebben ingevuld.
 Zien of leerlingen de formulieren binnen of buiten de gestelde deadline hebben ingevuld.
 
-## **Requirements voor externe personen**
+**Requirements voor externe personen**
 
 Eenmalige inlog om een student te kunnen beoordelen.
 
