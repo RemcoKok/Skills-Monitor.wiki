@@ -25,6 +25,8 @@ Een pagina voor de nog in te vullen formulieren die open staan voor de student.
 (met pagina voor de voortgang indien mogelijk)
 
 
+
+
 **Requirements voor docenten**
 
 Formulieren aanmaken.
@@ -54,11 +56,15 @@ Eigen antwoorden in een formulier kunnen aanpassen.
 Een algoritme zodat een cijfer uiteindelijk uit het ingevulde formulier rolt.
 
 
+
+
 **Requirements voor WED**
 
 Zien of leerlingen de formulieren hebben ingevuld.
 
 Zien of leerlingen de formulieren binnen of buiten de gestelde deadline hebben ingevuld.
+
+
 
 
 **Requirements voor externe personen**
