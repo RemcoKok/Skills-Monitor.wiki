@@ -1,9 +1,13 @@
 **Requirements voor studenten.**
 
 Formulieren bekijken die op de student van toepassing zijn.
+
 Formulier invullen voor zichzelf.
+
 Formulier ingevuld doorsturen naar medestudent.
+
 Formulier aanpassen nadat deze al is ingevuld door de student zelf.
+
 Samenstellen van eigen portfolio.
 Aanpassen van het portfolio van de student zelf.
 Inloggen op de applicatie(met HZ mail en wachtwoord indien mogelijk)
