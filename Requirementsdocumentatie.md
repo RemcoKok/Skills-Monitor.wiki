@@ -1,1 +1,2 @@
-Welcome to the Skills-Monitor wiki!
+Dit is de requirementsdocumentatie.
+Hier staan alle requirements voor Skills-Monitor
