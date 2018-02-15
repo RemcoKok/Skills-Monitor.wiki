@@ -25,7 +25,9 @@ Ingevulde formulieren sorteren op leerjaar student.
 Inloggen als docent op de applicatie.  
 Zoekbalk om studenten te zoeken.Formulier zelf kunnen invullen voor studenten.  
 Eigen antwoorden in een formulier kunnen aanpassen.  
-Een algoritme zodat een cijfer uiteindelijk uit het ingevulde formulier rolt.
+Een algoritme zodat een cijfer uiteindelijk uit het ingevulde formulier rolt.  
+Hetzelfde formulier voor meerdere niveaus zodat deze bij een hoger niveau een ander cijfer geeft dan bij een lager niveau.  
+
 
 
 
