@@ -1,4 +1,4 @@
-#**Product Backlog**
+# **Product Backlog**
 
 
 ## **Formulieren invullen:**
@@ -70,7 +70,7 @@
 * De WED docent kan ook op een bepaalde student klikken om zo meer info nog te krijgen en bepaalde taken openstellen aan die student alleen
 
 
-## **Formulieren aanmaken/openzetten**
+## **Formulieren aanmaken/openzetten**
 
 ### **Als** student **wil ik** een uitnodiging kunnen maken **zodat** een andere student daarmee een formulier voor mij kan invullen. (feature)
 * De student moet kunnen kiezen tussen de voor hem of haar opengezette formulieren. 
