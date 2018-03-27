@@ -1,1 +1,1 @@
-[Skills-Monitor](https://omfgdogs.com/)
+[Skills-Monitor](https://github.com/RemcoKok/Skills-Monitor)
